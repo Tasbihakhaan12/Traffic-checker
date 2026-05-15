@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Signal Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Traffic Signal Checker</h1>
+        <select id="colorInput">
+            <option value="">Select Signal Color</option>
+            <option value="red">Red</option>
+            <option value="yellow">Yellow</option>
+            <option value="green">Green</option>
+        </select>
+        <button onclick="signalChecker()">Check Signal</button>
+        <div class="traffic-light">
+            <div id="red-light" class="light"></div>
+            <div id="yellow-light" class="light"></div>
+            <div id="green-light" class="light"></div>
+        </div>
+        <div id="message"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

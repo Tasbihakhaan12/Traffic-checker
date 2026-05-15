@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(135deg, #b3b3b4 0%, #282e2e 100%);
+  color: #fff;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 30px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: black;
+}
+
+select,
+button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+select {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+select option {
+  background: #333;
+  color: #fff;
+}
+
+button {
+  background: #4caf50;
+  color: white;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+.traffic-light {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.light {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin: 5px;
+  background: #333;
+  transition: background 0.5s;
+}
+
+#red-light.active {
+  background: #ff0000;
+  box-shadow: 0 0 20px #ff0000;
+}
+#yellow-light.active {
+  background: #ffff00;
+  box-shadow: 0 0 20px #ffff00;
+}
+#green-light.active {
+  background: #00ff00;
+  box-shadow: 0 0 20px #00ff00;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
